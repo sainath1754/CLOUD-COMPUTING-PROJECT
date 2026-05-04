@@ -14,9 +14,9 @@ It covers 4 data sources (Web Logs, Transactions, Reviews, Social Media), solves
 | S.No | Name | Register Number | GitHub |
 |------|------|----------------|--------|
 | 1 | P.L.V.K. Sainath | RA2512052010016 | [sainath1754](https://github.com/sainath1754/) |
-| 2 | Kishore | RA2512052010039 | [kk6024](https://github.com/kk6024) |
+| 2 | Kishore K| RA2512052010039 | [kk6024](https://github.com/kk6024) |
 | 3 | Jaichandra R | RA2512052010057 | [Jayachandra7](https://github.com/Jayachandra7) |
-| 4 | Akash | RA2512052010059 | — |
+| 4 | Akash P| RA2512052010059 | [Akashpidikiti](https://github.com/Akashpidikiti) |
 
 ---
 
